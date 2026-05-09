@@ -1,0 +1,21 @@
+﻿id_client,nom,email,date_inscription,pays,plan,statut
+1,AlphaTech,contact@alphatech.ci,2021-01-15,Côte d'Ivoire,Basic,Actif
+2,BetaSoft,beta@betasoft.sn,2021-03-20,Sénégal,Standard,Actif
+3,GammaSolutions,gamma@gammasolutions.bf,2021-05-12,Burkina Faso,Premium,Churn
+4,DeltaCorp,delta@deltacorp.ml,2021-07-01,Mali,Basic,Actif
+5,EpsilonInc,epsilon@epsiloninc.tg,2021-08-18,Togo,Standard,Actif
+6,ZetaTech,zeta@zetatech.ci,2022-01-10,Côte d'Ivoire,Premium,Actif
+7,EtaSolutions,eta@etasolutions.sn,2022-03-05,Sénégal,Basic,Suspendu
+8,ThetaCorp,theta@thetacorp.bf,2022-06-12,Burkina Faso,Standard,Actif
+9,IotaInc,iota@iotainc.ml,2023-01-20,Mali,Premium,Churn
+10,KappaTech,kappa@kappatech.tg,2023-04-15,Togo,Standard,Actif
+11,LambdaGroup,contact@lambda.ci,2021-09-10,Côte d'Ivoire,Premium,Actif
+12,MuDigital,info@mudigital.sn,2021-10-22,Sénégal,Standard,Actif
+13,NuTech,contact@nutech.bf,2021-11-15,Burkina Faso,Basic,Churn
+14,XiCorp,admin@xicorp.ml,2022-02-18,Mali,Premium,Actif
+15,OmicronSoft,hello@omicron.tg,2022-04-05,Togo,Standard,Suspendu
+16,PhiAnalytics,contact@phi.ci,2022-07-11,Côte d'Ivoire,Premium,Actif
+17,ChiSystems,contact@chi.sn,2023-01-08,Sénégal,Basic,Actif
+18,PsiSolutions,contact@psi.bf,2023-03-17,Burkina Faso,Premium,Actif
+19,OmegaTech,contact@omega.ml,2023-06-20,Mali,Standard,Churn
+20,SigmaData,contact@sigma.tg,2024-01-15,Togo,Premium,Actif

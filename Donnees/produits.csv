@@ -1,0 +1,21 @@
+﻿id_produit,nom,categorie,prix
+1,Enterprise Dashboard,Analytics,1500000
+2,Advanced Reporting Suite,Reports,1200000
+3,Premium API Access,Integration,3500000
+4,Enterprise User Management,Admin,900000
+5,Smart Custom Alerts,Notifications,1800000
+6,AI Predictive Analytics,Analytics,7500000
+7,Data Warehouse Connector,Integration,4200000
+8,Compliance & Audit Module,Admin,2800000
+9,Real-Time Monitoring,Analytics,5200000
+10,Automated Financial Reports,Reports,2400000
+11,Multi-Region Deployment,Infrastructure,8900000
+12,Security & Encryption Pack,Security,6700000
+13,Advanced Role Management,Admin,1500000
+14,Customer Behavior Insights,Analytics,6300000
+15,White Label Solution,Customization,9500000
+16,API Rate Expansion Pack,Integration,2700000
+17,Advanced Notification Engine,Notifications,3100000
+18,Big Data Processing Engine,Infrastructure,12500000
+19,AI Recommendation System,Analytics,15800000
+20,Enterprise Automation Suite,Operations,22000000
